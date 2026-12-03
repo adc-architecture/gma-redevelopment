@@ -12,11 +12,11 @@
   <link
     href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="development.css?v=20261203-3" />
+  <link rel="stylesheet" href="development.css?v=20261203-4" />
 </head>
 
 <body>
-<header class="site-header">
+  <header class="site-header">
     <a class="wordmark" href="#overview" aria-label="Espora civic center overview">
       <img src="images/espora-logo.png" alt="Espora Municipal Civic Center Seal" class="wordmark-logo" />
       <span>Espora<br /><small>GMA Civic Center</small></span>
@@ -62,7 +62,7 @@
         <h2>Site Transformation: </h2>
         <h3>Existing Municipal Hall vs. Espora Redesign</h3>
       </div>
-      <div class="comparison-frame" id="transformationImage" role="group"
+      <div class="comparison-frame ba-slider" id="transformationImage" role="group"
         aria-label="Before and after comparison of the existing municipal hall and proposed Espora redesign">
         <img class="comparison-image comparison-before" src="images/old-gma.jpg"
           alt="Existing GMA municipal hall and site layout" draggable="false" />
@@ -70,8 +70,8 @@
           <img class="comparison-image" src="images/new-gma.png" alt="Proposed Espora civic center redesign"
             draggable="false" />
         </div>
-        <span class="comparison-badge comparison-badge-after">PROPOSED ESPORA REDESIGN</span>
-        <span class="comparison-badge comparison-badge-before">EXISTING MUNICIPAL HALL</span>
+        <span class="comparison-badge ba-badge comparison-badge-after">PROPOSED ESPORA REDESIGN</span>
+        <span class="comparison-badge ba-badge comparison-badge-before">EXISTING MUNICIPAL HALL</span>
         <span class="comparison-divider" aria-hidden="true"></span>
         <button class="comparison-handle" type="button" role="slider"
           aria-label="Compare existing municipal hall with proposed Espora redesign" aria-orientation="vertical"
@@ -93,10 +93,10 @@
       </div>
       <div class="sub-header-bar"><span>THE CIVIC LIFECYCLE</span><span>FROM NETWORK TO SHARED GROWTH</span></div>
       <img src="images/concept-lifecycle.png"
-        alt="Conceptual lifecycle: spore release, mycelium development, and mushroom formation"
+        alt="Oyster mushroom biomimicry progression: spore release, mycelium development, mushroom formation, and civic and cultural realization"
         class="board-img lifecycle-banner"
-        data-title="Conceptual Lifecycle: Spore Release, Mycelium Development &amp; Mushroom Formation"
-        data-desc="Diagram connecting spore release, mycelium development, and mushroom formation to the civic design concept."
+        data-title="Conceptual Development — Oyster Mushroom Biomimicry &amp; SDG Alignment"
+        data-desc="Four-part progression: Spore Release → Mycelium Development → Mushroom Formation → Civic &amp; Cultural Realization."
         onclick="openLightbox(this)" />
       <div class="concept-manifesto-box">
         <span class="eyebrow">OYSTER MUSHROOM BIOMIMICRY • CORE THESIS</span>
@@ -491,33 +491,36 @@
             onclick="openLightbox(this)" />
         </article>
       </div>
-      <div class="sub-header-bar"><span>ONE-STOP SHOP KIOSK</span><span>THREE-STEP FRICTIONLESS PROCESS</span></div>
-      <div class="grid-3 kiosk-flow">
-        <article class="card kiosk-step"><span class="step-number">01</span>
-          <p class="card-index">STATION 1</p>
-          <h3>Form Fill-Up</h3>
-          <p>Citizens begin independently at Station 1 to fill out their required forms.</p><img
-            src="images/kiosk-step-1.png" alt="Citizen completing forms at Station 1" class="board-img"
-            data-title="Step 1: Form Fill-Up (Station 1)"
-            data-desc="Citizens begin independently at Station 1 to fill out their required forms."
-            onclick="openLightbox(this)" />
-        </article>
-        <article class="card kiosk-step"><span class="step-number">02</span>
-          <p class="card-index">STATION 2</p>
-          <h3>Packaging &amp; Arranging</h3>
-          <p>Applicants proceed to Station 2 to organize and pack their documents cleanly into envelopes or folders.</p>
-          <img src="images/kiosk-step-2.png" alt="Applicant organizing documents at Station 2" class="board-img"
-            data-title="Step 2: Packaging &amp; Arranging (Station 2)"
-            data-desc="Users move to the central digital service kiosk to input their transaction details and scan their QR code for automated tracking."
+      <div class="sub-header-bar"><span>ONE-STOP SHOP KIOSK</span><span>FOUR-STEP FRICTIONLESS PROCESS</span></div>
+      <div class="grid-3 kiosk-flow oss-kiosk-grid">
+        <article class="card kiosk-step"><span class="step-number">1+2</span>
+          <p class="card-index">STATIONS 1 &amp; 2</p>
+          <h3>Step 1: Form Fill-Up (Station 1) &amp; Step 2: Packaging &amp; Arranging (Station 2)</h3>
+          <p>Citizens begin independently at Station 1 to fill up their required forms, then proceed to Station 2 to
+            arrange, organize, and pack their documents cleanly into envelopes or folders.</p><img
+            src="images/kiosk-step-1.png" alt="Form fill-up and document packaging at Stations 1 and 2"
+            class="board-img"
+            data-title="Step 1: Form Fill-Up (Station 1) &amp; Step 2: Packaging &amp; Arranging (Station 2)"
+            data-desc="Citizens begin independently at Station 1 to fill up their required forms, then proceed to Station 2 to arrange, organize, and pack their documents cleanly into envelopes or folders."
             onclick="openLightbox(this)" />
         </article>
         <article class="card kiosk-step"><span class="step-number">03</span>
           <p class="card-index">STATION 3</p>
-          <h3>Kiosk Fill-Up &amp; QR Scan</h3>
-          <p>Users move to the central digital service kiosk to input transaction details and scan their QR code for
-            automated tracking.</p><img src="images/kiosk-step-3.png"
-            alt="User entering transaction details and scanning a QR code at Station 3" class="board-img"
-            data-title="Step 3: Kiosk Fill-Up &amp; QR Scan (Station 3)"
+          <h3>Step 3: Kiosk Fill-Up &amp; QR Scan (Station 3)</h3>
+          <p>Users move to the central digital service kiosk to input their transaction details and scan their QR code
+            for automated tracking.</p>
+          <img src="images/kiosk-step-2.png" alt="User entering transaction details and scanning a QR code at Station 3"
+            class="board-img" data-title="Step 3: Kiosk Fill-Up &amp; QR Scan (Station 3)"
+            data-desc="Users move to the central digital service kiosk to input their transaction details and scan their QR code for automated tracking."
+            onclick="openLightbox(this)" />
+        </article>
+        <article class="card kiosk-step"><span class="step-number">04</span>
+          <p class="card-index">STATION 4</p>
+          <h3>Step 4: Drop-Box Submission (Station 4)</h3>
+          <p>Citizens deposit their packed, QR-tagged documents directly into the drop-box slots—completing the process
+            seamlessly with zero staff interaction.</p><img src="images/kiosk-step-3.png"
+            alt="Citizens depositing QR-tagged documents into the drop-box at Station 4" class="board-img"
+            data-title="Step 4: Drop-Box Submission (Station 4)"
             data-desc="Citizens deposit their packed, QR-tagged documents directly into the drop-box slots—completing the process seamlessly with zero staff interaction."
             onclick="openLightbox(this)" />
         </article>
@@ -670,9 +673,17 @@
 
   <footer class="site-footer">
     <span>GMA Municipal Civic Center / Espora</span>
-    <span>Gather to grow, scatter to sow</span>
-    <a href="#overview">Back to top ↑</a>
+    <span></span>
+    <span>Dela Cruz, Deocampo, Guerrero | AR402</span>
   </footer>
+
+  <a href="#overview" class="back-to-top-fab" id="backToTopFab" aria-label="Back to top" title="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <line x1="12" y1="19" x2="12" y2="5"></line>
+      <polyline points="5 12 12 5 19 12"></polyline>
+    </svg>
+  </a>
 
   <dialog id="lightboxModal" aria-labelledby="lightboxTitle" aria-describedby="lightboxDescription">
     <div class="lightbox-content">
@@ -753,6 +764,23 @@
     lightboxModal.addEventListener("click", (event) => {
       if (event.target === lightboxModal) lightboxModal.close();
     });
+
+
+    (function initBackToTopFab() {
+      const fab = document.getElementById('backToTopFab');
+      if (!fab) return;
+
+      function toggleFab() {
+        if (window.scrollY > 300) {
+          fab.classList.add('is-visible');
+        } else {
+          fab.classList.remove('is-visible');
+        }
+      }
+
+      window.addEventListener('scroll', toggleFab, { passive: true });
+      toggleFab();
+    })();
   </script>
 </body>
 
